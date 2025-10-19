@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --primary-purple: #8e51ff;
+  --background-light: #f7f8f8;
+  --success-green: #4ade80;
+  --error-red: #f43f5e;
+  --text-color: #434343;
+}
+
+body {
+  font-family: "Vazir", Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
